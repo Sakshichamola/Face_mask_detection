@@ -1,0 +1,5 @@
+opencv-python
+pandas
+tensorflow
+scikit-learn
+joblib
